@@ -31,3 +31,6 @@ Learnify is a responsive online learning platform created using HTML5 and CSS3.
 1. Download or clone the project.
 2. Open the project folder.
 3. Open index.html in a browser.
+
+##Author
+Anuraj Jaiswal
